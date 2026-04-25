@@ -1,0 +1,68 @@
+# Environment & secrets — NEVER commit these
+.env
+*.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.hypothesis/
+*.db
+*.sqlite
+*.sqlite3
+
+# Database & vector store data
+lance_data/
+uploads/
+docmind.db
+joblens.db
+test_joblens.db
+*.db
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Docker
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Kiro IDE
+.kiro/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# n8n local data
+n8n/
+
+# Test artifacts & Selenium scripts
+selenium_debug.py
+selenium_inspect.py
+selenium_poll_debug.py
+selenium_poll_debug2.py
+selenium_full_page.py
+selenium_test.py
+selenium_e2e.py
