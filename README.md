@@ -63,6 +63,7 @@ Paste a job description. Upload your resume. In **30 seconds** you get a complet
 🔇  Silence after applying    →   🤖  Ask the AI anything about the role
 ```
 
+<!--
 ---
 
 ## 🖥️ Demo
@@ -74,6 +75,7 @@ Tip: A 30-second GIF showing the full flow (paste JD → analyze → see results
 is the single most impactful thing you can add to this README.
 Replace this block with:  ![Demo](assets/demo.gif)
 ```
+-->
 
 ### What You Get in 30 Seconds
 
